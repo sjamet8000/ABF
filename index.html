@@ -28,15 +28,20 @@
 		<script src="dist/plugin/notes.js"></script>
 		<script src="dist/plugin/markdown.js"></script>
 		<script src="dist/plugin/highlight.js"></script>
+		<script src="https://presentations.jowisoftware.de/socket.io/socket.io.min.js"></script>
+		<script src="https://presentations.jowisoftware.de/_remote/plugin/remote.js"></script>
 		<script>
 			// More info about initialization & config:
 			// - https://revealjs.com/initialization/
 			// - https://revealjs.com/config/
 			Reveal.initialize({
 				hash: true,
-
+			    remote: {
+			        remote: true,
+			        server: "https://presentations.jowisoftware.de/"
+			    },
 				// Learn about plugins: https://revealjs.com/plugins/
-				plugins: [RevealMarkdown, RevealHighlight, RevealNotes],
+				plugins: [RevealMarkdown, RevealHighlight, RevealNotes, RevealRemote],
 			});
 		</script>
 	</body>
